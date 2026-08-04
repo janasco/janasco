@@ -4,8 +4,6 @@
 
 Hi, I'm J̼a̼y̼m̼a̼r̼ A̼n̼a̼s̼c̼o̼, a passionate self-taught Web Developer and a freelance IT support from Philippines.
 
-I learned a lot from the open-source community and I love how collaboration and knowledge sharing happened through open-source.
-
 - 🔭 I’m currently working on APEXS
 - 👯 I am looking to collaborate with others or find people who want to invest in my projects.
 - 🥅 2026 Goals: Build Investments, like put money into assets or savings that grow over time.
