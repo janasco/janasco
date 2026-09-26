@@ -6,7 +6,6 @@ Hi, I'm J̼a̼y̼m̼a̼r̼ A̼n̼a̼s̼c̼o̼, a passionate self-taught Web Deve
 
 - 🔭 I’m currently working on APEXS
 - 👯 I am looking to collaborate with others or find people who want to invest in my projects.
-- 🥅 2026 Goals: Build Investments, like put money into assets or savings that grow over time.
 - 💬 Ask me about anything, I am happy to help;
 
 
