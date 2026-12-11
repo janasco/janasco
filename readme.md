@@ -24,10 +24,30 @@
 
 ### 🚀 Projects
 
+**Hardware & IoT**
+
 | Project | What it does | Built with |
 |---|---|---|
-| [**On Off My PC**](https://onoffmypc.com) · [live](https://onoffmypc.com) | Power a desktop PC on or off from anywhere in the world using a tiny always-on helper | Web · Cloudflare |
-| [**Weatherlink Web Console**](https://wwebconsole.com/) · [live](https://wwebconsole.com/) | Independent web console for Davis WeatherLink stations: monitor from any browser, share a display link for TVs and lobbies, keep credentials private | Web · Cloudflare |
+| [**JK BMS Remote**](https://github.com/janasco/jkbmsr) | Independent, open-source monitoring for JK-BMS battery systems | ESP32 · BLE · Cloudflare |
+| [**Batey**](https://github.com/janasco/batey) | Unified battery app (BLE + cloud) spun out from JKBMSR — casual shorthand for battery infrastructure | BLE · Cloud |
+| [**On Off My PC**](https://onoffmypc.com) · [live](https://onoffmypc.com) | Power a desktop PC on or off from anywhere in the world using a tiny always-on helper | ESP32 · Web |
+| [**DTRDesk**](https://github.com/janasco/dtrdesk) | Open-source DTRDesk ESP8266 hardware and firmware | ESP8266 · IoT |
+| [**WL Alert**](https://github.com/apexsinc/wlalert) | WeatherLink account and DID/subscription management and alerting | WeatherLink · Cloud |
+| [**WiFi Connect**](https://wificone.com) · [live](https://wificone.com) | Quickly share and connect to WiFi networks without typing out passwords | Web |
+
+**Web & software**
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**SecretMsg**](https://github.com/janasco/secretmsg) | Open-source anonymous Q&A, viral templates and story stickers for Instagram and TikTok | Web |
+| [**Sinka**](https://janasco.github.io/sinka/) · [live](https://janasco.github.io/sinka/) | Fan one Gmail inbox out to many team inboxes. IMAP APPEND copies, never forwards | Cloudflare · IMAP |
+| [**CareShift**](https://github.com/janasco/Careshift) | Family care coordination — medications, appointments, tasks for the whole care team | Web |
+| [**Davis Weather Station**](https://davisweatherstation.com) · [live](https://davisweatherstation.com) | Independent directory of authorized Davis Instruments resellers, with product catalog and smart buying guide | Web |
+| [**ApexValue**](https://github.com/apexsinc/apexvalue) | apexvalue.com website | Web |
+| [**Weatherlink Web Console**](https://wwebconsole.com/) · [live](https://wwebconsole.com/) | Independent web console for Davis WeatherLink stations: monitor from any browser, share a display link, keep credentials private | Cloudflare Workers · D1 |
+| [**VigilCam**](https://github.com/janasco/VigilCam) | AI-driven NVR for USB, IP (RTSP/HTTP) and ONVIF cameras — an open alternative to ZoneMinder, Frigate, Shinobi | AI · NVR |
+| [**iCamify**](https://github.com/janasco/icamify) | Self-hosted NVR/VMS with FFmpeg media pipeline, low-latency live view, local AI, tiered retention | Node.js · FFmpeg |
+| [**Kami**](https://janasco.github.io/kami) · [live](https://janasco.github.io/kami) | Open-source App Screenshot Studio for solo developers and creators | Web |
 
 ### 🧰 Tech stack
 
@@ -45,10 +65,17 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
+**Hardware & IoT**
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![ESP8266](https://img.shields.io/badge/ESP8266-E7352C?style=flat-square&logo=espressif&logoColor=white)
+![BLE](https://img.shields.io/badge/Bluetooth%20LE-0082FC?style=flat-square&logo=bluetooth&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white)
+
 **Tools & services**
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
 ### 📊 GitHub
 
