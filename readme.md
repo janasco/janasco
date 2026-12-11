@@ -22,6 +22,15 @@
 - 🤝 Open to freelance work, collaborations, and interesting problems worth solving.
 - ☕ You can support my work via [Buy Me a Coffee](https://buymeacoffee.com/sendjanasco) or [PayPal](https://paypal.me/sendjanasco).
 
+### 📱 Mobile apps
+
+| App | What it does | Built with |
+|---|---|---|
+| [**JK BMS Bluetooth**](https://play.google.com/store/apps/details?id=com.jkbmsr.ble) · [Play Store](https://play.google.com/store/apps/details?id=com.jkbmsr.ble) | Monitor your JK-BMS over Bluetooth — no gateway, no cloud account | Kotlin · BLE |
+| [**JK BMS Contributor**](https://play.google.com/store/apps/details?id=com.jkbmsr.contributor) · [Play Store](https://play.google.com/store/apps/details?id=com.jkbmsr.contributor) | Donate anonymous JK-BMS battery data to improve support. No account required | Kotlin · BLE |
+| [**OnOffMyPC**](https://play.google.com/store/apps/details?id=com.onoffmypc.android) · [Play Store](https://play.google.com/store/apps/details?id=com.onoffmypc.android) | Turn your PC on or off from anywhere, with live status and instant alerts | Kotlin · Android |
+| [**SecretMsg**](https://play.google.com/store/apps/details?id=net.secretmsg.android_app) · [Play Store](https://play.google.com/store/apps/details?id=net.secretmsg.android_app) | Share a link, collect honest anonymous questions, and reply on your own terms | Kotlin · Android |
+
 ### 🚀 Projects
 
 **Hardware & IoT**
@@ -64,6 +73,11 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Mobile**
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white)
 
 **Hardware & IoT**
 ![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white)
