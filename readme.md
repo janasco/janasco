@@ -50,12 +50,11 @@
 ![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
-### 📊 GitHub stats
+### 📊 GitHub
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=janasco&show_icons=true&hide_border=true&bg_color=f6f6f5&title_color=0a0a0a&icon_color=0a0a0a&text_color=525252&ring_color=0a0a0a" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janasco&layout=compact&hide_border=true&bg_color=f6f6f5&title_color=0a0a0a&text_color=525252" alt="Most used languages" />
-</p>
+[![Followers](https://img.shields.io/github/followers/janasco?style=flat-square&logo=github&label=Followers&color=0a0a0a)](https://github.com/janasco?tab=followers)
+[![Stars](https://img.shields.io/github/stars/janasco?style=flat-square&logo=github&label=Stars&color=0a0a0a&affiliations=OWNER)](https://github.com/janasco?tab=repositories)
+[![Public repos](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fjanasco&query=%24.public_repos&style=flat-square&logo=github&label=Public%20repos&color=0a0a0a)](https://github.com/janasco?tab=repositories)
 
 ### 📫 Get in touch
 
