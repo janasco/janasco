@@ -1,36 +1,68 @@
-# 👨‍💼 About Me : 
-                                                                                              
-## Father of two kiddos and full-stack developer!
+<div align="center">
 
-Hi, I'm J̼a̼y̼m̼a̼r̼ A̼n̼a̼s̼c̼o̼, a passionate self-taught Web Developer and a freelance IT support from Philippines.
+## Hi, I'm Jaymar Anasco 👋
 
-- 🔭 I’m currently working on APEXS
-- 👯 I am looking to collaborate with others or find people who want to invest in my projects.
-- 💬 Ask me about anything, I am happy to help;
+**Web operator & digital partner — building dependable websites and the systems that keep them online.**
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-portfolio.janasco.com-7c3aed?style=flat-square)](https://portfolio.janasco.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-janasco-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/janasco)
+[![Email](https://img.shields.io/badge/Email-me%40janasco.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:me@janasco.com)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sendjanasco)
+[![PayPal](https://img.shields.io/badge/PayPal-00457C?style=flat-square&logo=paypal&logoColor=white)](https://paypal.me/sendjanasco)
+
+<img src="https://komarev.com/ghpvc/?username=janasco&label=Profile%20views&color=7c3aed&style=flat-square" alt="Profile views" />
+
+</div>
+
+### About me
+
+- 🌐 I build and operate dependable websites and the infrastructure behind them: Cloudflare Workers, D1, R2, DNS, TLS, and email delivery.
+- 🔧 Self-taught web developer and freelance IT support from the Philippines — the person people call when something breaks at 2am.
+- 🧭 I enjoy finding the root cause instead of guessing, and leaving systems better than I found them.
+- 🤝 Open to freelance work, collaborations, and interesting problems worth solving.
+- ☕ You can support my work via [Buy Me a Coffee](https://buymeacoffee.com/sendjanasco) or [PayPal](https://paypal.me/sendjanasco).
+
+### 🚀 Projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**On Off My PC**](https://onoffmypc.com) · [live](https://onoffmypc.com) | Power a desktop PC on or off from anywhere in the world using a tiny always-on helper | Web · Cloudflare |
+| [**Weatherlink Web Console**](https://wwebconsole.com/) · [live](https://wwebconsole.com/) | Independent web console for Davis WeatherLink stations: monitor from any browser, share a display link for TVs and lobbies, keep credentials private | Web · Cloudflare |
+
+### 🧰 Tech stack
+
+**Cloud & infrastructure**
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare R2](https://img.shields.io/badge/Cloudflare%20R2-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![DNS & TLS](https://img.shields.io/badge/DNS%20%26%20TLS-0A0A0A?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+**Web**
+![Astro](https://img.shields.io/badge/Astro-FF5D01?style=flat-square&logo=astro&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Tools & services**
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Resend](https://img.shields.io/badge/Resend-000000?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+
+### 📊 GitHub stats
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=janasco&show_icons=true&hide_border=true&bg_color=f6f6f5&title_color=0a0a0a&icon_color=0a0a0a&text_color=525252&ring_color=0a0a0a" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=janasco&layout=compact&hide_border=true&bg_color=f6f6f5&title_color=0a0a0a&text_color=525252" alt="Most used languages" />
+</p>
+
+### 📫 Get in touch
+
+- 🌐 Portfolio: [portfolio.janasco.com](https://portfolio.janasco.com/)
+- 📧 Email: [me@janasco.com](mailto:me@janasco.com)
+- ☕ Support: [Buy Me a Coffee](https://buymeacoffee.com/sendjanasco) · [PayPal](https://paypal.me/sendjanasco)
 
 ---
 
-  ## 💰You can help me by Donating
-  [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/sendjanasco) [![PayPal](https://img.shields.io/badge/PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/sendjanasco)
-
-<img src="https://user-images.githubusercontent.com/64004539/165444064-67ec916c-660c-410d-91ce-1f39704a3981.svg" align="center">
-
- 
- 
-
- 
-<!-- commented code
- 📫 How to reach me: 
-* <a href="url"><img src="https://user-images.githubusercontent.com/64004539/163582926-dc45bd01-75d7-4a94-a19a-f4a1bafcefef.png" align="left" height="23" width="23" ></a> [Email](mailto:contact@janasco.com)
-* <a href="url"><img src="https://user-images.githubusercontent.com/64004539/163581667-d02ef14e-f7bb-4b0a-8a16-b656bd3b1110.jpg" align="left" height="23" width="23" ></a> [Instagram](https://www.instagram.com/jaymaranasco/)
-* <a href="url"><img src="https://user-images.githubusercontent.com/64004539/163582101-31cb9cce-ea07-4ab3-a85b-741cd253d4cc.png" align="left" height="19" width="23" ></a> [YouTube](https://www.youtube.com/channel/UCsmnYhcEjfnsdCzwwMC3G5A/)
- 
-<a href="url"><img src="https://user-images.githubusercontent.com/64004539/165816472-f73feba2-1e40-4548-b332-780c27d4fbc0.gif" align="left" height="300"> <a href="url"><img src="https://user-images.githubusercontent.com/64004539/165815697-dce341ab-e933-4bd2-9336-4b86c5df88cd.gif" align="right"> 
- 
- </a> [![68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313430302f312a56714c597334383158396b775f43546f7367716c63672e706e67](https://user-images.githubusercontent.com/64004539/166110563-c1914324-4d21-47a2-bb71-ed10d4b7ad0a.png)](https://www.buymeacoffee.com/sendjanasco)
- 
- 
- <a href="url"><img src="https://user-images.githubusercontent.com/64004539/165814098-8b4cc2c5-321e-428e-a7d8-0611d527a2b7.gif" align="right" height="120" width="160"> -->
- 
-
+*Father of two and a self-taught web developer from the Philippines.*
