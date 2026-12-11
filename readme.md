@@ -38,11 +38,11 @@
 | Project | What it does | Built with |
 |---|---|---|
 | [**JK BMS Remote**](https://github.com/janasco/jkbmsr) | Independent, open-source monitoring for JK-BMS battery systems | ESP32 · BLE · Cloudflare |
-| [**Batey**](https://github.com/janasco/batey) | Unified battery app (BLE + cloud) spun out from JKBMSR — casual shorthand for battery infrastructure | BLE · Cloud |
-| [**On Off My PC**](https://onoffmypc.com) · [live](https://onoffmypc.com) | Power a desktop PC on or off from anywhere in the world using a tiny always-on helper | ESP32 · Web |
+| [**Batey**](https://github.com/janasco/batey) | Unified battery app (BLE + cloud) spun out from JKBMSR | BLE · Cloud |
+| [**On Off My PC**](https://onoffmypc.com) · [live](https://onoffmypc.com) | Power a desktop PC on or off from anywhere using a tiny always-on helper | ESP32 · Web |
 | [**DTRDesk**](https://github.com/janasco/dtrdesk) | Open-source DTRDesk ESP8266 hardware and firmware | ESP8266 · IoT |
 | [**WL Alert**](https://github.com/apexsinc/wlalert) | WeatherLink account and DID/subscription management and alerting | WeatherLink · Cloud |
-| [**WiFi Connect**](https://wificone.com) · [live](https://wificone.com) | Quickly share and connect to WiFi networks without typing out passwords | Web |
+| [**WiFi Connect**](https://wificone.com) · [live](https://wificone.com) | Quickly share and connect to WiFi networks without typing passwords | Web |
 
 **Web & software**
 
@@ -51,12 +51,25 @@
 | [**SecretMsg**](https://github.com/janasco/secretmsg) | Open-source anonymous Q&A, viral templates and story stickers for Instagram and TikTok | Web |
 | [**Sinka**](https://janasco.github.io/sinka/) · [live](https://janasco.github.io/sinka/) | Fan one Gmail inbox out to many team inboxes. IMAP APPEND copies, never forwards | Cloudflare · IMAP |
 | [**CareShift**](https://github.com/janasco/Careshift) | Family care coordination — medications, appointments, tasks for the whole care team | Web |
-| [**Davis Weather Station**](https://davisweatherstation.com) · [live](https://davisweatherstation.com) | Independent directory of authorized Davis Instruments resellers, with product catalog and smart buying guide | Web |
+| [**Davis Weather Station**](https://davisweatherstation.com) · [live](https://davisweatherstation.com) | Independent directory of authorized Davis Instruments resellers | Web |
 | [**ApexValue**](https://github.com/apexsinc/apexvalue) | apexvalue.com website | Web |
-| [**Weatherlink Web Console**](https://wwebconsole.com/) · [live](https://wwebconsole.com/) | Independent web console for Davis WeatherLink stations: monitor from any browser, share a display link, keep credentials private | Cloudflare Workers · D1 |
-| [**VigilCam**](https://github.com/janasco/VigilCam) | AI-driven NVR for USB, IP (RTSP/HTTP) and ONVIF cameras — an open alternative to ZoneMinder, Frigate, Shinobi | AI · NVR |
-| [**iCamify**](https://github.com/janasco/icamify) | Self-hosted NVR/VMS with FFmpeg media pipeline, low-latency live view, local AI, tiered retention | Node.js · FFmpeg |
+| [**Weatherlink Web Console**](https://wwebconsole.com/) · [live](https://wwebconsole.com/) | Independent web console for Davis WeatherLink stations | Cloudflare Workers · D1 |
+| [**VigilCam**](https://github.com/janasco/VigilCam) | AI-driven NVR for USB, IP (RTSP/HTTP) and ONVIF cameras | AI · NVR |
+| [**iCamify**](https://github.com/janasco/icamify) | Self-hosted NVR/VMS with FFmpeg media pipeline, local AI, tiered retention | Node.js · FFmpeg |
 | [**Kami**](https://janasco.github.io/kami) · [live](https://janasco.github.io/kami) | Open-source App Screenshot Studio for solo developers and creators | Web |
+
+**APEXS Inc.**
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Support**](https://github.com/apexsinc/support) | APEXS support portal | Web |
+| [**Chat**](https://github.com/apexsinc/chat) | APEXS: Chat Us on Discord | Discord |
+| [**FAQs**](https://github.com/apexsinc/faqs) | Frequently Asked Questions | Web |
+| [**Weather Cebu**](https://github.com/apexsinc/weather-cebu-owm) | OpenWeatherMap data from Cebu | Weather · API |
+| [**WeatherLink Demo**](https://github.com/apexsinc/demo-weather-owm) | Demo of weather from OpenWeatherMap | Weather · API |
+| [**Davis VP Console Demo**](https://github.com/apexsinc/demo-davis-vpconsole) | Demo archive of Davis Vantage Pro console | Weather · Davis |
+| [**APEXS Website**](https://github.com/apexsinc/apexsinc.github.io) | APEXS Inc. website source code | Web |
+| [**Static Files**](https://github.com/apexsinc/static) | Static files for APEXS Inc. | Web |
 
 ### 🧰 Tech stack
 
